@@ -8,7 +8,7 @@ const { DatabaseSync } = require('node:sqlite');
 
 const PORT = process.env.PORT || 3000;
 const APP_URL = (process.env.APP_URL || `http://localhost:${PORT}`).replace(/\/$/, '');
-const DATA_DIR = process.env.DATA_DIR || __dirname;
+const DATA_DIR = process.env.DATA_DIR || (process.env.VERCEL ? '/tmp' : __dirname);
 const DB_FILE = path.join(DATA_DIR, 'pxs.sqlite');
 const LEGACY_JSON = path.join(DATA_DIR, 'data.json');   // migrated automatically on first run
 const PUBLIC_DIR = fs.existsSync(path.join(__dirname, 'public', 'index.html')) ? path.join(__dirname, 'public') : __dirname;
@@ -413,4 +413,4 @@ const server = http.createServer(async (req, res) => {
 if (require.main === module) {
   server.listen(PORT, () => console.log(`PXS Coin running at http://localhost:${PORT}`));
 }
-module.exports = { server };
+module.exports = server;

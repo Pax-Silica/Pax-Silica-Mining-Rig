@@ -413,4 +413,4 @@ const server = http.createServer(async (req, res) => {
 if (require.main === module) {
   server.listen(PORT, () => console.log(`PXS Coin running at http://localhost:${PORT}`));
 }
-module.exports = { server };
+module.exports = server;

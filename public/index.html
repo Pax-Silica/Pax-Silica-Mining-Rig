@@ -498,7 +498,7 @@ main{max-width:1500px;margin:0 auto 0 220px;padding:20px 22px 38px;display:grid;
   <div class="pxs-slogan">MINE <i>•</i> EARN <i>•</i> GROW TOGETHER</div>
   <div class="tools">
     <span class="pxs-connected"><i></i>Connected <b>▮▮▮</b></span>
-    <button class="icon-btn pxs-notification" aria-label="Notifications" onclick="toast('You are all caught up')">♧<em>3</em></button>
+    <button class="icon-btn pxs-notification" aria-label="Notifications" onclick="toast('You are all caught up')">🔔<em>3</em></button>
     <button class="avatar" id="avatar" aria-label="Account" onclick="show('profile')">?</button>
   </div>
   <nav class="nav" aria-label="Main navigation">
@@ -1159,7 +1159,7 @@ VIEWS.dash = function(){
    '<h1>The Future of Digital Finance <em>is Here!</em></h1>'+
    '<p>PXS Coin — a next-generation rewards community for a better tomorrow.</p>'+
    '<button class="btn" onclick="show(\'mine\')">⚒ Start Mining <span aria-hidden="true">→</span></button></div>'+
-   '<div class="pxs-hero-coin"><img src="assets/dashboard-core.webp" alt="PXS Coin holographic core"></div>'+
+   '<div class="pxs-hero-coin" aria-hidden="true"></div>'+
    '<div class="pxs-hero-side">'+
      '<div class="pxs-mini-stat"><span class="stat-label">Your Balance</span><strong>'+pxsNum(balance)+' PXS</strong><small>Account reward points</small></div>'+
      '<div class="pxs-mini-stat"><span class="stat-label">Mining Power</span><strong>'+rateText+'</strong><small>'+(active?'● Session active':'● Session idle')+'</small></div>'+

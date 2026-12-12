@@ -40,7 +40,7 @@ const SUPABASE_API = process.env.SUPABASE_URL && process.env.SUPABASE_PUBLISHABL
 
 const MIME = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
-  '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon'
+  '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.b64': 'text/plain; charset=utf-8'
 };
 const SECURITY = {
   'X-Content-Type-Options': 'nosniff',

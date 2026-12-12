@@ -218,6 +218,65 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(
   .note-row{padding:14px 16px}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+/* PXS reference dashboard refresh */
+:root{--bg:#020714;--surface:#061522;--line:rgba(31,207,255,.28);--border-strong:rgba(28,231,255,.72);--green:#28ff55;--lime:#b8ff24;--cyan:#13dfff;--white:#f1fbff;--muted:#9ab8cb;--line-hi:#00d9ff}
+body{background:radial-gradient(ellipse at 50% 38%,rgba(0,112,255,.20),transparent 48%),linear-gradient(180deg,#010714,#020916 58%,#01040b);color:var(--white)}
+body::before{background-image:linear-gradient(rgba(0,196,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,196,255,.045) 1px,transparent 1px);background-size:42px 42px;opacity:.48}
+body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(0,5,18,.35),rgba(0,8,20,.78)),url("assets/dashboard-core.webp") center 22%/cover no-repeat;opacity:.27}
+.top{max-width:1500px;margin:12px auto 0;border:1px solid rgba(0,210,255,.32);background:rgba(1,9,22,.82);box-shadow:0 0 35px rgba(0,149,255,.12),inset 0 1px rgba(255,255,255,.06)}
+.brandsm{font-size:20px;letter-spacing:1px}.brandsm img{width:54px;height:54px;border:1px solid #20ff76;box-shadow:0 0 20px #00eaff}
+.brandsm span:after{content:"PAX SILICA  •  MINE · EARN · GROW TOGETHER";display:block;font-size:9px;letter-spacing:2px;color:var(--green);line-height:1.1}
+.nav{gap:5px}.nav button{color:#c3d9eb;border-radius:14px}.nav button.on{color:#baff27;background:linear-gradient(120deg,rgba(0,255,82,.17),rgba(0,196,255,.10));border-color:rgba(43,255,111,.65);box-shadow:0 0 20px rgba(0,255,94,.15)}
+.icon-btn,.avatar{border-color:rgba(0,211,255,.5);background:rgba(0,17,35,.82)}
+main{max-width:1500px;gap:15px;padding:18px 20px 40px}
+.glass,.stat{background:linear-gradient(145deg,rgba(2,29,52,.84),rgba(2,9,23,.88));border:1px solid rgba(0,209,255,.42);border-radius:20px;box-shadow:0 0 22px rgba(0,157,255,.12),inset 0 1px rgba(255,255,255,.06);backdrop-filter:blur(14px)}
+.hub{grid-template-columns:205px minmax(0,1fr) 260px;gap:14px}
+.eco{border-color:rgba(0,217,255,.42)}.eco-menu button{background:rgba(1,15,31,.72);border-color:rgba(0,197,255,.22)}
+.hero-center{min-height:440px;border:1px solid rgba(0,222,255,.75);background:linear-gradient(90deg,rgba(0,5,20,.82),rgba(0,8,22,.12) 55%,rgba(0,6,20,.15)),url("assets/dashboard-core.webp") center/cover no-repeat;box-shadow:0 0 45px rgba(0,166,255,.25),inset 0 0 35px rgba(0,206,255,.18)}
+.hero-center:before{content:"THE FUTURE OF DIGITAL FINANCE";position:absolute;left:5%;top:17%;max-width:230px;font-size:clamp(22px,3vw,38px);font-weight:900;line-height:1.08;font-style:italic;text-shadow:0 2px 18px #001020}
+.hero-center:after{content:"IS HERE  ✦  EXPLORE THE PXS ECOSYSTEM";position:absolute;left:5%;top:43%;padding:11px 17px;border:1px solid var(--green);border-radius:13px;color:var(--green);font-weight:800;background:rgba(0,15,25,.78);box-shadow:0 0 22px rgba(0,255,70,.25)}
+.hero-overlay{left:auto;right:14px;bottom:14px;width:min(48%,390px);text-align:right;background:rgba(0,9,22,.78);border-color:rgba(0,218,255,.55)}
+.hero-overlay .big{font-size:clamp(27px,3.5vw,44px);color:#fff;text-shadow:0 0 22px rgba(0,210,255,.65)}
+.free{border-color:rgba(30,255,85,.45);background:linear-gradient(160deg,rgba(0,48,42,.8),rgba(0,11,24,.94))}
+.btn{background:linear-gradient(105deg,#00e74c,#00aaff);color:#00101a;border:1px solid rgba(255,255,255,.35);box-shadow:0 0 22px rgba(0,255,85,.26);font-weight:900}
+.btn.ghost{background:rgba(0,20,40,.75);color:#c8f5ff;border:1px solid rgba(0,208,255,.5);box-shadow:none}
+.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.stat{padding:17px 18px}.stat-label{color:#8dbad2}.stat-value{color:#f2fbff;text-shadow:0 0 15px rgba(0,188,255,.25)}
+.features{background:rgba(0,12,28,.75);border:1px solid rgba(0,208,255,.36)}
+.features div{color:#d7f1ff}.features i{filter:drop-shadow(0 0 7px #00cfff)}
+.ring .fg{stroke:#22ff52;filter:drop-shadow(0 0 8px #00faff)}
+.auth{position:relative}.auth:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,4,16,.62),rgba(0,8,24,.84)),url("assets/dashboard-core.webp") center/cover}
+.auth-art{border-color:rgba(0,208,255,.5);box-shadow:0 0 50px rgba(0,165,255,.18)}
+.phone{background:linear-gradient(160deg,rgba(0,35,58,.9),rgba(1,8,22,.96));border-color:rgba(0,224,255,.58)}
+.field{background:rgba(0,12,28,.8);border-color:rgba(0,197,255,.25)}
+.note{border-color:#00d9ff}
+@media(max-width:980px){.hub{grid-template-columns:1fr 1fr}.hero-center{grid-column:1/-1;min-height:400px}.eco{display:none}}
+@media(max-width:760px){
+ body{background:#020817}.top{position:sticky;top:0;margin:0;border-radius:0 0 16px 16px;padding:8px 12px;gap:8px}
+ .brandsm{gap:7px;font-size:14px}.brandsm img{width:44px;height:44px}.brandsm span:after{font-size:7px;letter-spacing:1px}
+ .nav{position:fixed;left:9px;right:9px;bottom:8px;top:auto;margin:0;z-index:40;padding:7px 5px;justify-content:space-around;overflow:hidden;gap:0;border-radius:20px;background:rgba(0,10,25,.96);border:1px solid rgba(0,223,255,.62);box-shadow:0 0 28px rgba(0,180,255,.25),0 15px 45px #000}
+ .nav button{display:flex;flex:1;min-width:0;flex-direction:column;gap:2px;padding:7px 2px;font-size:10px;color:#c8e6f7}
+ .nav button[data-t="about"],.nav button[data-t="roadmap"],.nav button[data-t="tokenomics"]{display:none}
+ .nav button[data-t="dash"]:after{content:"Home"}.nav button[data-t="mine"]:after{content:"Mining"}.nav button[data-t="wallet"]:after{content:"Wallet"}.nav button[data-t="profile"]:after{content:"Profile"}
+ .nav button[data-t="dash"],.nav button[data-t="mine"],.nav button[data-t="wallet"],.nav button[data-t="profile"]{font-size:0}
+ .nav button[data-t="dash"] i,.nav button[data-t="mine"] i,.nav button[data-t="wallet"] i,.nav button[data-t="profile"] i{font-size:20px}
+ .nav button[data-t="dash"]:after,.nav button[data-t="mine"]:after,.nav button[data-t="wallet"]:after,.nav button[data-t="profile"]:after{font-size:10px}
+ .soon{display:none}
+ main{padding:10px 10px 100px;gap:11px}
+ .hub{grid-template-columns:1fr;gap:10px}.hero-center{grid-column:auto;min-height:355px;border-radius:19px}
+ .hero-center:before{left:5%;top:12%;max-width:145px;font-size:23px}
+ .hero-center:after{left:5%;top:39%;font-size:10px;padding:8px 11px}
+ .hero-overlay{width:auto;left:10px;right:10px;bottom:10px;text-align:center;padding:10px}
+ .hero-overlay .big{font-size:32px}
+ .free{padding:15px}.free .bars{height:76px;margin:5px 0 8px}.free .pick{font-size:30px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.stat{padding:12px}.stat-value{font-size:17px}
+ .features{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .glass{padding:14px}.toast{bottom:90px}
+ .auth{padding:10px}.auth-art-image{max-height:260px}
+}
+@media(prefers-reduced-motion:reduce){body:after{display:none}}
+
 </style>
 </head>
 <body>
@@ -890,6 +949,62 @@ async function claimDaily() {
     }
   }
 })();
+
+/* Reference-matched dashboard layout; all figures below come from the signed-in account/config. */
+VIEWS.dash = () => {
+  const u=S.user, on=!!u.miningSince, daily=dailyState(), earned=total();
+  S.lastReady=daily.ready;
+  const bars=Array.from({length:24},(_,i)=>'<i style="--h:'+ (14+Math.abs(Math.sin(i*1.41))*55)+'px"></i>').join('');
+  return `
+  <section class="hub pxs-home">
+    <aside class="glass eco">
+      <h2>PXS ECOSYSTEM</h2><p class="muted">Mine · Earn · Grow Together</p>
+      <nav class="eco-menu">
+        <button onclick="show('dash')"><i>⌂</i>Home</button>
+        <button onclick="show('mine')"><i>⛏</i>Mining</button>
+        <button onclick="show('wallet')"><i>▣</i>Wallet</button>
+        <button onclick="show('profile')"><i>♙</i>Profile</button>
+      </nav>
+    </aside>
+    <section class="glass hero-center">
+      <div class="hero-overlay">
+        <div class="muted">WELCOME BACK, <b style="color:#fff">@${esc(u.username)}</b></div>
+        <div class="big"><span id="live">${earned.toFixed(2)}</span> <small style="font-size:15px">PXS</small></div>
+        <p class="muted small-note">PRE-LAUNCH REWARD POINTS · ${on?'MINING ACTIVE':'READY TO MINE'}</p>
+      </div>
+    </section>
+    <aside class="glass free">
+      <div class="pick">⚡</div><h2>MINING ENGINE</h2>
+      <span class="soon-badge">${on?'● ACTIVE':'● STANDBY'}</span>
+      <div class="bars" aria-hidden="true">${bars}</div>
+      <b style="font-size:22px;color:var(--green)">${Number(S.config.rate).toFixed(2)} PXS / HR</b>
+      <button class="btn ${on?'ghost':'pulse'}" onclick="toggleMine()">${on?'Stop & Collect':'▶ Start Mining'}</button>
+      <p class="muted small-note">Session limit: ${S.config.maxHours} hours</p>
+    </aside>
+  </section>
+  <section class="glass" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:18px 20px">
+    <div style="display:flex;align-items:center;gap:14px;min-width:0">
+      <span style="font-size:34px;color:var(--green)">▣</span><div><span class="stat-label">YOUR BALANCE</span><div class="big" style="font-size:clamp(25px,4vw,38px)"><span id="balance">${Number(u.balance).toFixed(2)}</span> <small style="font-size:14px">PXS</small></div><span class="stat-sub">Available pre-launch reward points</span></div>
+    </div>
+    <button class="btn" onclick="show('mine')">Claim Rewards →</button>
+  </section>
+  <section class="stats" aria-label="PXS account statistics">
+    <div class="stat"><span class="stat-label">Mining progress</span><b class="stat-value">${Math.min(100,Math.round(hours(u)/S.config.maxHours*100))}%</b><span class="stat-sub">Current session</span></div>
+    <div class="stat"><span class="stat-label">Mining rate</span><b class="stat-value">${Number(S.config.rate).toFixed(2)} PXS/h</b><span class="stat-sub">${on?'Session running':'Not currently mining'}</span></div>
+    <div class="stat"><span class="stat-label">Daily reward</span><b class="stat-value">${daily.ready?'Ready':'In '+daily.hoursLeft+'h'}</b><span class="stat-sub">+${S.config.dailyBonus} PXS every 24h</span></div>
+    <div class="stat"><span class="stat-label">Community referrals</span><b class="stat-value">${u.referrals}</b><span class="stat-sub">Friends who joined</span></div>
+  </section>
+  <section class="features">
+    <div><i>◈</i>Account security</div><div><i>⌁</i>Reward tracking</div><div><i>🌐</i>Global community</div><div><i>⚡</i>Mining session</div>
+  </section>
+  <section class="glass" style="display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap">
+    <div><span class="stat-label">DAILY REWARD</span><h2>Claim your daily PXS</h2><p class="muted small-note">Your next eligible reward is based on your account claim history.</p></div>
+    <button class="btn ${daily.ready?'pulse':'ghost'}" onclick="claimDaily()" ${daily.ready?'':'disabled'}>${daily.ready?'🎁 Claim '+S.config.dailyBonus+' PXS':'Available in '+daily.hoursLeft+'h'}</button>
+  </section>
+  <p class="muted small-note center">PXS balances are pre-launch platform reward points, not cryptocurrency or cash value. Mining rate is the configured app reward rate, not proof of blockchain mining.</p>
+  `;
+};
+
 </script>
 </body>
 </html>

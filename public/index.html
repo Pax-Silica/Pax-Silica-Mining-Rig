@@ -230,7 +230,7 @@ html,body{min-height:100%;background:#010714}
 body{position:relative;isolation:isolate;color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(ellipse at 48% 25%,rgba(0,112,255,.2),transparent 43%),#010714}
 body::before{z-index:-1;opacity:.38;background-image:linear-gradient(rgba(0,203,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(0,203,255,.055) 1px,transparent 1px);background-size:44px 44px}
 body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(180deg,rgba(0,4,17,.28),rgba(0,7,21,.68) 54%,rgba(0,3,13,.88))}
-.pxs-space-loop{position:fixed;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;object-position:center center;opacity:.82;pointer-events:none;background:#020817}
+.pxs-space-loop{position:fixed;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;object-position:center center;opacity:.76;filter:blur(3px) brightness(.64) saturate(1.18);transform:scale(1.05);pointer-events:none;background:#020817}
 #auth,#app{position:relative;z-index:0}
 #app{min-height:100vh;overflow-x:clip}
 .hidden{display:none!important}
@@ -458,7 +458,7 @@ main{max-width:1500px;margin:0 auto 0 220px;padding:20px 22px 38px;display:grid;
 <body>
 <noscript><p class="center muted" style="padding:24px">PXS Coin needs JavaScript to run.</p></noscript>
 
-<video class="pxs-space-loop" autoplay muted loop playsinline preload="metadata" poster="assets/dashboard-core.webp" aria-hidden="true"><source src="assets/pxs-space-loop.mp4" type="video/mp4"></video>
+<video class="pxs-space-loop" autoplay muted loop playsinline preload="none" poster="assets/dashboard-core.webp" aria-hidden="true"></video>
 <section id="auth" class="auth">
   <div class="auth-art">
     <img class="auth-art-image" src="assets/auth-hero.webp" alt="PXS COIN PAX SILICA futuristic coin and ecosystem artwork">
@@ -1226,6 +1226,28 @@ window.pxsUpdateDashboard = function(){
 };
 setInterval(window.pxsUpdateDashboard,1000);
 
+</script>
+<script>
+/* Load the small, muted PXS loop only when motion is allowed; poster remains the fallback. */
+(() => {
+  const video = document.querySelector('.pxs-space-loop');
+  if (!video || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  fetch('assets/pxs-space-loop.mp4.b64', { cache: 'force-cache' })
+    .then(response => response.ok ? response.text() : '')
+    .then(encoded => {
+      if (!encoded) return;
+      const raw = atob(encoded.trim());
+      const bytes = new Uint8Array(raw.length);
+      for (let i = 0; i < raw.length; i++) bytes[i] = raw.charCodeAt(i);
+      const objectUrl = URL.createObjectURL(new Blob([bytes], { type: 'video/mp4' }));
+      video.src = objectUrl;
+      video.load();
+      const play = () => video.play().catch(() => {});
+      video.addEventListener('canplay', play, { once: true });
+      play();
+    })
+    .catch(() => {});
+})();
 </script>
 </body>
 </html>

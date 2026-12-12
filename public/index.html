@@ -219,69 +219,246 @@ code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 
-/* PXS reference dashboard refresh */
-:root{--bg:#020714;--surface:#061522;--line:rgba(31,207,255,.28);--border-strong:rgba(28,231,255,.72);--green:#28ff55;--lime:#b8ff24;--cyan:#13dfff;--white:#f1fbff;--muted:#9ab8cb;--line-hi:#00d9ff}
-body{background:radial-gradient(ellipse at 50% 38%,rgba(0,112,255,.20),transparent 48%),linear-gradient(180deg,#010714,#020916 58%,#01040b);color:var(--white)}
-body::before{background-image:linear-gradient(rgba(0,196,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(0,196,255,.045) 1px,transparent 1px);background-size:42px 42px;opacity:.48}
-body::after{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:linear-gradient(180deg,rgba(0,5,18,.35),rgba(0,8,20,.78)),url("assets/dashboard-core.webp") center 22%/cover no-repeat;opacity:.27}
-.top{max-width:1500px;margin:12px auto 0;border:1px solid rgba(0,210,255,.32);background:rgba(1,9,22,.82);box-shadow:0 0 35px rgba(0,149,255,.12),inset 0 1px rgba(255,255,255,.06)}
-.brandsm{font-size:20px;letter-spacing:1px}.brandsm img{width:54px;height:54px;border:1px solid #20ff76;box-shadow:0 0 20px #00eaff}
-.brandsm span:after{content:"PAX SILICA  •  MINE · EARN · GROW TOGETHER";display:block;font-size:9px;letter-spacing:2px;color:var(--green);line-height:1.1}
-.nav{gap:5px}.nav button{color:#c3d9eb;border-radius:14px}.nav button.on{color:#baff27;background:linear-gradient(120deg,rgba(0,255,82,.17),rgba(0,196,255,.10));border-color:rgba(43,255,111,.65);box-shadow:0 0 20px rgba(0,255,94,.15)}
-.icon-btn,.avatar{border-color:rgba(0,211,255,.5);background:rgba(0,17,35,.82)}
-main{max-width:1500px;gap:15px;padding:18px 20px 40px}
-.glass,.stat{background:linear-gradient(145deg,rgba(2,29,52,.84),rgba(2,9,23,.88));border:1px solid rgba(0,209,255,.42);border-radius:20px;box-shadow:0 0 22px rgba(0,157,255,.12),inset 0 1px rgba(255,255,255,.06);backdrop-filter:blur(14px)}
-.hub{grid-template-columns:205px minmax(0,1fr) 260px;gap:14px}
-.eco{border-color:rgba(0,217,255,.42)}.eco-menu button{background:rgba(1,15,31,.72);border-color:rgba(0,197,255,.22)}
-.hero-center{min-height:440px;border:1px solid rgba(0,222,255,.75);background:linear-gradient(90deg,rgba(0,5,20,.82),rgba(0,8,22,.12) 55%,rgba(0,6,20,.15)),url("assets/dashboard-core.webp") center/cover no-repeat;box-shadow:0 0 45px rgba(0,166,255,.25),inset 0 0 35px rgba(0,206,255,.18)}
-.hero-center:before{content:"THE FUTURE OF DIGITAL FINANCE";position:absolute;left:5%;top:17%;max-width:230px;font-size:clamp(22px,3vw,38px);font-weight:900;line-height:1.08;font-style:italic;text-shadow:0 2px 18px #001020}
-.hero-center:after{content:"IS HERE  ✦  EXPLORE THE PXS ECOSYSTEM";position:absolute;left:5%;top:43%;padding:11px 17px;border:1px solid var(--green);border-radius:13px;color:var(--green);font-weight:800;background:rgba(0,15,25,.78);box-shadow:0 0 22px rgba(0,255,70,.25)}
-.hero-overlay{left:auto;right:14px;bottom:14px;width:min(48%,390px);text-align:right;background:rgba(0,9,22,.78);border-color:rgba(0,218,255,.55)}
-.hero-overlay .big{font-size:clamp(27px,3.5vw,44px);color:#fff;text-shadow:0 0 22px rgba(0,210,255,.65)}
-.free{border-color:rgba(30,255,85,.45);background:linear-gradient(160deg,rgba(0,48,42,.8),rgba(0,11,24,.94))}
-.btn{background:linear-gradient(105deg,#00e74c,#00aaff);color:#00101a;border:1px solid rgba(255,255,255,.35);box-shadow:0 0 22px rgba(0,255,85,.26);font-weight:900}
-.btn.ghost{background:rgba(0,20,40,.75);color:#c8f5ff;border:1px solid rgba(0,208,255,.5);box-shadow:none}
-.stats{grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
-.stat{padding:17px 18px}.stat-label{color:#8dbad2}.stat-value{color:#f2fbff;text-shadow:0 0 15px rgba(0,188,255,.25)}
-.features{background:rgba(0,12,28,.75);border:1px solid rgba(0,208,255,.36)}
-.features div{color:#d7f1ff}.features i{filter:drop-shadow(0 0 7px #00cfff)}
-.ring .fg{stroke:#22ff52;filter:drop-shadow(0 0 8px #00faff)}
-.auth{position:relative}.auth:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,4,16,.62),rgba(0,8,24,.84)),url("assets/dashboard-core.webp") center/cover}
-.auth-art{border-color:rgba(0,208,255,.5);box-shadow:0 0 50px rgba(0,165,255,.18)}
-.phone{background:linear-gradient(160deg,rgba(0,35,58,.9),rgba(1,8,22,.96));border-color:rgba(0,224,255,.58)}
-.field{background:rgba(0,12,28,.8);border-color:rgba(0,197,255,.25)}
-.note{border-color:#00d9ff}
-@media(max-width:980px){.hub{grid-template-columns:1fr 1fr}.hero-center{grid-column:1/-1;min-height:400px}.eco{display:none}}
-@media(max-width:760px){
- body{background:#020817}.top{position:sticky;top:0;margin:0;border-radius:0 0 16px 16px;padding:8px 12px;gap:8px}
- .brandsm{gap:7px;font-size:14px}.brandsm img{width:44px;height:44px}.brandsm span:after{font-size:7px;letter-spacing:1px}
- .nav{position:fixed;left:9px;right:9px;bottom:8px;top:auto;margin:0;z-index:40;padding:7px 5px;justify-content:space-around;overflow:hidden;gap:0;border-radius:20px;background:rgba(0,10,25,.96);border:1px solid rgba(0,223,255,.62);box-shadow:0 0 28px rgba(0,180,255,.25),0 15px 45px #000}
- .nav button{display:flex;flex:1;min-width:0;flex-direction:column;gap:2px;padding:7px 2px;font-size:10px;color:#c8e6f7}
- .nav button[data-t="about"],.nav button[data-t="roadmap"],.nav button[data-t="tokenomics"]{display:none}
- .nav button[data-t="dash"]:after{content:"Home"}.nav button[data-t="mine"]:after{content:"Mining"}.nav button[data-t="wallet"]:after{content:"Wallet"}.nav button[data-t="profile"]:after{content:"Profile"}
- .nav button[data-t="dash"],.nav button[data-t="mine"],.nav button[data-t="wallet"],.nav button[data-t="profile"]{font-size:0}
- .nav button[data-t="dash"] i,.nav button[data-t="mine"] i,.nav button[data-t="wallet"] i,.nav button[data-t="profile"] i{font-size:20px}
- .nav button[data-t="dash"]:after,.nav button[data-t="mine"]:after,.nav button[data-t="wallet"]:after,.nav button[data-t="profile"]:after{font-size:10px}
- .soon{display:none}
- main{padding:10px 10px 100px;gap:11px}
- .hub{grid-template-columns:1fr;gap:10px}.hero-center{grid-column:auto;min-height:355px;border-radius:19px}
- .hero-center:before{left:5%;top:12%;max-width:145px;font-size:23px}
- .hero-center:after{left:5%;top:39%;font-size:10px;padding:8px 11px}
- .hero-overlay{width:auto;left:10px;right:10px;bottom:10px;text-align:center;padding:10px}
- .hero-overlay .big{font-size:32px}
- .free{padding:15px}.free .bars{height:76px;margin:5px 0 8px}.free .pick{font-size:30px}
- .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}.stat{padding:12px}.stat-value{font-size:17px}
- .features{grid-template-columns:repeat(2,minmax(0,1fr))}
- .glass{padding:14px}.toast{bottom:90px}
- .auth{padding:10px}.auth-art-image{max-height:260px}
+
+/* ===== PXS COIN — proposal-matched frontend ===== */
+:root{
+ --bg:#020817;--surface:#061a2d;--line:rgba(0,213,255,.34);--border-strong:rgba(0,226,255,.7);
+ --green:#32ff4e;--lime:#b8ff28;--cyan:#12dfff;--white:#f4fbff;--muted:#9bb9cc;--line-hi:#05d7ff;
+ --pxs-panel:linear-gradient(145deg,rgba(0,29,52,.88),rgba(1,9,23,.92))
 }
-@media(prefers-reduced-motion:reduce){body:after{display:none}}
+html,body{min-height:100%;background:#010714}
+body{position:relative;isolation:isolate;color:var(--white);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:radial-gradient(ellipse at 48% 25%,rgba(0,112,255,.2),transparent 43%),#010714}
+body::before{z-index:-1;opacity:.38;background-image:linear-gradient(rgba(0,203,255,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(0,203,255,.055) 1px,transparent 1px);background-size:44px 44px}
+body::after{content:"";position:fixed;inset:0;z-index:-2;pointer-events:none;background:linear-gradient(180deg,rgba(0,4,17,.28),rgba(0,7,21,.68) 54%,rgba(0,3,13,.88))}
+.pxs-space-loop{position:fixed;inset:0;z-index:-3;width:100%;height:100%;object-fit:cover;object-position:center center;opacity:.82;pointer-events:none;background:#020817}
+#auth,#app{position:relative;z-index:0}
+#app{min-height:100vh;overflow-x:clip}
+.hidden{display:none!important}
+.glass,.stat{background:var(--pxs-panel);border:1px solid rgba(0,210,255,.43);border-radius:20px;box-shadow:0 0 24px rgba(0,149,255,.13),inset 0 1px 0 rgba(255,255,255,.08);backdrop-filter:blur(15px) saturate(135%);-webkit-backdrop-filter:blur(15px) saturate(135%)}
+h1,h2,h3{color:var(--white)}
+.muted,.small-note,.stat-sub{color:#a0bfd2}
+.top.pxs-top{position:sticky;top:0;z-index:35;max-width:none;width:100%;height:88px;margin:0;padding:10px 26px;display:flex;align-items:center;gap:18px;border:0;border-bottom:1px solid rgba(0,213,255,.42);border-radius:0;background:linear-gradient(180deg,rgba(0,8,23,.92),rgba(0,10,26,.78));box-shadow:0 10px 38px rgba(0,0,0,.35);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+.brandsm{display:flex;align-items:center;gap:13px;white-space:nowrap}
+.brandsm img{width:58px;height:58px;border-radius:50%;border:1px solid rgba(47,255,96,.85);box-shadow:0 0 18px rgba(0,255,90,.35),0 0 18px rgba(0,201,255,.24)}
+.brandsm span{display:flex;flex-direction:column;line-height:1}
+.brandsm span b{font-size:23px;letter-spacing:1px;font-style:italic;font-weight:900;color:#e8f6ff;text-shadow:0 2px 12px rgba(0,195,255,.48)}
+.brandsm span small{margin-top:5px;color:var(--green);font-size:16px;letter-spacing:1.3px;font-weight:900;font-style:italic}
+.pxs-slogan{margin:auto;color:#c1d9e9;font-size:12px;letter-spacing:3px;white-space:nowrap}
+.pxs-slogan i{font-style:normal;color:var(--green);padding:0 8px}
+.tools{display:flex;align-items:center;gap:13px;margin-left:auto}
+.pxs-connected{height:40px;padding:0 16px;display:flex;align-items:center;gap:9px;border:1px solid rgba(0,225,255,.52);border-radius:99px;background:rgba(0,28,42,.75);font-size:13px;font-weight:750;box-shadow:0 0 18px rgba(0,209,255,.12)}
+.pxs-connected i{width:10px;height:10px;border-radius:50%;background:var(--green);box-shadow:0 0 12px var(--green)}
+.pxs-connected b{color:var(--green);font-size:11px;letter-spacing:1px}
+.pxs-notification{position:relative;width:46px;height:46px;border-color:rgba(0,208,255,.62);background:rgba(0,15,32,.78);font-size:23px}
+.pxs-notification em{position:absolute;right:-3px;top:-4px;min-width:19px;height:19px;border-radius:99px;display:grid;place-items:center;background:#f21c48;color:#fff;font-style:normal;font-size:11px;font-weight:900;border:1px solid #061527}
+.avatar{width:48px;height:48px;border:2px solid var(--cyan);background:linear-gradient(135deg,#00a5cf,#07365e);color:white;font-size:18px;box-shadow:0 0 15px rgba(0,213,255,.32)}
+.pxs-menu-btn{display:none}
+.nav{position:fixed;z-index:34;left:14px;top:112px;bottom:18px;width:190px;margin:0;padding:14px 10px;display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:8px;overflow:auto;border:1px solid rgba(0,205,255,.45);border-radius:21px;background:linear-gradient(180deg,rgba(0,17,37,.93),rgba(0,8,22,.96));box-shadow:0 12px 40px rgba(0,0,0,.46),0 0 22px rgba(0,190,255,.12);backdrop-filter:blur(16px)}
+.nav button{min-height:49px;width:100%;flex:0 0 auto;display:flex;align-items:center;gap:13px;padding:10px 14px;border:1px solid transparent;border-radius:14px;background:transparent;color:#cee5f4;text-align:left;font-size:14px;font-weight:650;cursor:pointer;white-space:nowrap}
+.nav button i{width:24px;text-align:center;font-size:22px;font-style:normal;color:#a9edff;filter:drop-shadow(0 0 6px rgba(0,206,255,.42))}
+.nav button span{display:block}
+.nav button.on{color:#c9ff5e;background:linear-gradient(100deg,rgba(13,255,70,.19),rgba(0,194,255,.10));border-color:rgba(42,255,89,.7);box-shadow:0 0 22px rgba(36,255,72,.15),inset 0 0 16px rgba(14,216,255,.08)}
+.nav button.on i{color:var(--green);filter:drop-shadow(0 0 9px var(--green))}
+.nav button:hover{background:rgba(0,192,255,.1);border-color:rgba(0,206,255,.3)}
+main{max-width:1500px;margin:0 auto 0 220px;padding:20px 22px 38px;display:grid;gap:14px}
+#page{min-width:0}
+.btn{min-height:48px;padding:12px 20px;border:1px solid rgba(255,255,255,.35);border-radius:15px;background:linear-gradient(105deg,#00e94c,#00c7eb);color:#00101a;font-weight:900;letter-spacing:.15px;box-shadow:0 0 22px rgba(0,255,85,.24),inset 0 1px rgba(255,255,255,.48)}
+.btn:hover{filter:brightness(1.08);box-shadow:0 0 28px rgba(0,255,85,.36)}
+.btn.ghost{background:rgba(0,20,43,.82);border:1px solid rgba(0,214,255,.58);color:#d8f6ff;box-shadow:0 0 14px rgba(0,200,255,.1)}
+.btn:disabled{opacity:.48}
+.big{color:#f4fbff;text-shadow:0 0 20px rgba(0,205,255,.52);font-weight:900;letter-spacing:-.8px}
+.stat-label,.pxs-eyebrow{font-size:11px;font-weight:850;letter-spacing:1.7px;color:#a5d1e8;text-transform:uppercase}
+.pxs-dashboard{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:14px}
+.pxs-hero{grid-column:1/-1;position:relative;min-height:340px;overflow:hidden;display:grid;grid-template-columns:minmax(220px,.82fr) minmax(240px,1.1fr) minmax(210px,.78fr);gap:10px;align-items:center;padding:26px 24px;border:1px solid rgba(0,218,255,.58);border-radius:23px;background:linear-gradient(90deg,rgba(0,4,17,.91) 0%,rgba(0,8,24,.78) 35%,rgba(0,8,25,.14) 72%,rgba(0,8,22,.45) 100%),url("assets/dashboard-core.webp") center/cover no-repeat;box-shadow:0 0 34px rgba(0,173,255,.18),inset 0 0 34px rgba(0,196,255,.08)}
+.pxs-hero-copy{position:relative;z-index:2;max-width:360px}
+.pxs-hero-copy h1{margin:10px 0 13px;font-size:clamp(30px,3.1vw,49px);line-height:1.02;font-weight:900;font-style:italic;letter-spacing:-1px;text-shadow:0 3px 20px rgba(0,0,0,.8)}
+.pxs-hero-copy h1 em{display:block;color:var(--green);font-style:italic}
+.pxs-hero-copy p{max-width:330px;margin:0 0 18px;color:#d6eafa;font-size:15px;line-height:1.5}
+.pxs-hero-copy .btn{min-width:190px}
+.pxs-hero-coin{height:100%;min-height:260px;display:flex;align-items:center;justify-content:center;pointer-events:none}
+.pxs-hero-coin img{width:min(100%,390px);max-height:310px;object-fit:contain;filter:drop-shadow(0 0 20px rgba(0,218,255,.38));mix-blend-mode:screen;opacity:.9}
+.pxs-hero-side{display:grid;gap:10px;position:relative;z-index:2}
+.pxs-mini-stat{padding:13px 15px;border:1px solid rgba(0,208,255,.58);border-radius:17px;background:rgba(0,11,29,.83);box-shadow:0 0 17px rgba(0,177,255,.16),inset 0 1px rgba(255,255,255,.07)}
+.pxs-mini-stat strong{display:block;margin-top:5px;font-size:23px;line-height:1.15;overflow-wrap:anywhere}
+.pxs-mini-stat small{display:block;margin-top:5px;color:var(--green);font-weight:750}
+.pxs-balance{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:18px 24px;border:1px solid rgba(0,221,255,.74);border-radius:20px;background:linear-gradient(100deg,rgba(0,37,54,.9),rgba(0,12,29,.94));box-shadow:0 0 24px rgba(0,195,255,.19),inset 0 1px rgba(255,255,255,.08)}
+.pxs-balance-left{display:flex;align-items:center;gap:18px;min-width:0}
+.pxs-big-icon{width:54px;height:54px;flex:none;display:grid;place-items:center;border:1px solid rgba(51,255,89,.58);border-radius:16px;color:var(--green);font-size:30px;text-shadow:0 0 13px var(--green);box-shadow:0 0 18px rgba(28,255,78,.16)}
+.pxs-balance-value{margin-top:3px;font-size:clamp(27px,3.4vw,43px);font-weight:900;line-height:1.08;letter-spacing:-.9px;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.pxs-balance-value small{font-size:15px;letter-spacing:0;color:#c9e7f9}
+.pxs-balance-note{margin-top:5px;color:var(--green);font-size:13px;font-weight:800}
+.pxs-balance .btn{min-width:190px;max-width:220px}
+.pxs-engine{grid-column:1/-1;display:grid;grid-template-columns:minmax(220px,.8fr) minmax(230px,1.2fr);gap:20px;align-items:center;padding:18px 24px;border:1px solid rgba(0,221,255,.68);border-radius:20px;background:linear-gradient(100deg,rgba(0,21,40,.95),rgba(0,10,26,.88));box-shadow:0 0 22px rgba(0,196,255,.16),inset 0 1px rgba(255,255,255,.08)}
+.pxs-engine-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pxs-engine-head h2{font-size:19px}
+.pxs-engine-head .bolt{color:var(--green);font-size:27px;text-shadow:0 0 13px var(--green)}
+.pxs-live-pill{padding:5px 13px;border:1px solid rgba(37,255,89,.62);border-radius:99px;background:rgba(0,255,70,.09);color:var(--green);font-size:12px;font-weight:900;letter-spacing:1px}
+.pxs-live-pill i{font-style:normal;font-size:10px;padding-right:5px}
+.pxs-engine-rate{margin-top:10px;color:var(--green);font-size:clamp(34px,4.2vw,56px);font-weight:950;line-height:1;text-shadow:0 0 22px rgba(28,255,76,.28);font-variant-numeric:tabular-nums}
+.pxs-engine-sub{margin-top:8px;color:#a8cadd;font-size:13px}
+.pxs-chart{height:120px;display:flex;align-items:flex-end;gap:5px;padding:10px 4px 0;border-bottom:1px solid rgba(0,215,255,.4);background:repeating-linear-gradient(to bottom,transparent 0 28px,rgba(0,193,255,.12) 29px 30px)}
+.pxs-chart i{flex:1;min-width:3px;height:var(--bar);border-radius:4px 4px 0 0;background:linear-gradient(180deg,#b7ff38,#05d7ff);box-shadow:0 0 9px rgba(0,233,255,.35);animation:pxsBarPulse 2.4s ease-in-out infinite alternate;animation-delay:var(--delay)}
+@keyframes pxsBarPulse{from{filter:brightness(.76)}to{filter:brightness(1.35)}}
+.pxs-engine-chart-label{display:flex;justify-content:space-between;margin-top:6px;color:#83c8e1;font-size:11px;font-weight:750;letter-spacing:1px}
+.pxs-progress{grid-column:1/span 8;display:grid;grid-template-columns:160px minmax(0,1fr);gap:17px;align-items:center;padding:17px 19px;border:1px solid rgba(0,224,255,.62);border-radius:20px;background:linear-gradient(130deg,rgba(0,23,43,.94),rgba(0,9,26,.95));box-shadow:0 0 22px rgba(0,179,255,.13)}
+.pxs-ring-wrap{width:148px;height:148px;position:relative;display:grid;place-items:center}
+.pxs-ring-wrap svg{width:100%;height:100%;transform:rotate(-90deg)}
+.pxs-ring-wrap circle{fill:none;stroke-width:8}
+.pxs-ring-wrap .track{stroke:rgba(0,199,255,.16)}
+.pxs-ring-wrap .value{stroke:url(#pxsRingGradient);stroke-linecap:round;stroke-dasharray:326.7;transition:stroke-dashoffset .4s}
+.pxs-ring-center{position:absolute;text-align:center}
+.pxs-ring-center b{display:block;font-size:30px;line-height:1;color:#ecfbff}
+.pxs-ring-center span{font-size:11px;color:#a5c8dc;font-weight:800}
+.pxs-progress-info{display:grid;gap:11px}
+.pxs-info-row{display:flex;align-items:center;gap:11px;justify-content:space-between;border-bottom:1px solid rgba(0,206,255,.17);padding-bottom:8px}
+.pxs-info-row:last-child{border-bottom:0;padding-bottom:0}
+.pxs-info-row span{color:#a7c6db;font-size:12px}
+.pxs-info-row strong{display:block;color:#effaff;font-size:16px;font-variant-numeric:tabular-nums}
+.pxs-info-row em{color:var(--green);font-size:11px;font-style:normal}
+.pxs-time{grid-column:9/-1;padding:19px 17px;display:flex;flex-direction:column;justify-content:center;gap:12px;border:1px solid rgba(0,212,255,.74);border-radius:20px;background:linear-gradient(145deg,rgba(0,34,60,.9),rgba(0,8,26,.96));box-shadow:0 0 24px rgba(0,157,255,.16)}
+.pxs-time-title{display:flex;align-items:center;gap:9px;color:#d7f3ff;font-size:13px;font-weight:800}
+.pxs-time-title i{font-style:normal;color:var(--cyan);font-size:21px}
+.pxs-time-value{font-size:clamp(20px,2.5vw,28px);font-weight:900;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pxs-time .btn{width:100%;max-width:none;min-height:42px;padding:9px 12px}
+.pxs-monitor{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(160px,.7fr);gap:18px;align-items:center;padding:15px 20px;border:1px solid rgba(42,255,98,.5);border-radius:18px;background:linear-gradient(100deg,rgba(0,23,40,.94),rgba(0,10,26,.94));box-shadow:0 0 20px rgba(0,255,87,.1)}
+.pxs-monitor-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:9px}
+.pxs-monitor-title strong{font-size:14px}
+.pxs-terminal-lines{display:grid;gap:5px;color:#b8d9e8;font:11px/1.35 ui-monospace,SFMono-Regular,Consolas,monospace}
+.pxs-terminal-lines b{color:var(--green);font-weight:800}
+.pxs-monitor-bars{height:52px;display:flex;align-items:flex-end;gap:4px}
+.pxs-monitor-bars i{flex:1;height:var(--bar);border-radius:3px 3px 0 0;background:linear-gradient(180deg,#1affe1,#06adff 58%,#18ff4e);box-shadow:0 0 8px rgba(0,210,255,.2)}
+.pxs-bottom{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.pxs-bottom-card{min-width:0;padding:16px 18px;border:1px solid rgba(0,210,255,.48);border-radius:19px;background:var(--pxs-panel);box-shadow:0 0 20px rgba(0,164,255,.12)}
+.pxs-card-heading{display:flex;align-items:center;gap:10px;margin-bottom:13px}
+.pxs-card-heading i{font-style:normal;color:var(--cyan);font-size:22px}
+.pxs-card-heading h3{font-size:15px}
+.pxs-health-row,.pxs-activity-row{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0;border-bottom:1px solid rgba(0,210,255,.14);font-size:12px;color:#b8d3e4}
+.pxs-health-row:last-child,.pxs-activity-row:last-child{border-bottom:0}
+.pxs-health-row strong,.pxs-activity-row strong{color:#f0fbff;text-align:right}
+.pxs-status-ok{color:var(--green)!important}
+.pxs-daily-card{display:flex;align-items:center;justify-content:space-between;gap:14px}
+.pxs-gift{font-size:38px;filter:drop-shadow(0 0 8px rgba(0,255,70,.4))}
+.pxs-daily-card h3{font-size:18px}
+.pxs-daily-card p{margin:5px 0 0;color:#b2cad9;font-size:12px}
+.pxs-daily-card .btn{width:auto;min-width:145px}
+.pxs-disclaimer{grid-column:1/-1;margin:0;text-align:center;color:#9bb7ca;font-size:11px;line-height:1.45}
+.pxs-page-heading{grid-column:1/-1;margin:3px 0 4px}
+.pxs-page-heading h1{font-size:27px;font-weight:900}
+.pxs-page-heading p{margin:5px 0 0;color:#a8c8dc;font-size:13px}
+.pxs-page-card{grid-column:1/-1;padding:22px}
+.pxs-profile-grid{display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px}
+.pxs-profile-identity{display:grid;justify-items:center;align-content:start;gap:10px;padding:20px;border:1px solid rgba(0,213,255,.3);border-radius:18px;background:rgba(0,15,33,.65);text-align:center}
+.pxs-profile-avatar{width:92px;height:92px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 30% 25%,#1cdcff,#053a67 58%,#061628);border:2px solid var(--cyan);box-shadow:0 0 28px rgba(0,210,255,.28);font-size:36px;font-weight:900}
+.pxs-profile-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.pxs-detail{padding:14px;border:1px solid rgba(0,206,255,.24);border-radius:14px;background:rgba(0,10,27,.58);min-width:0}
+.pxs-detail span{display:block;font-size:11px;color:#a4c4d8;text-transform:uppercase;letter-spacing:1.1px}
+.pxs-detail strong{display:block;margin-top:6px;overflow-wrap:anywhere}
+.pxs-page-card p{color:#b6ccdc;line-height:1.55}
+.auth{min-height:100vh;grid-template-columns:minmax(0,1fr) minmax(360px,.9fr);gap:26px}
+.auth-art,.phone{border:1px solid rgba(0,214,255,.5);background:linear-gradient(155deg,rgba(0,32,54,.76),rgba(0,7,23,.94));box-shadow:0 0 30px rgba(0,171,255,.19)}
+.field{background:rgba(0,12,29,.8);border-color:rgba(0,200,255,.3)}
+.seg button.on{background:linear-gradient(90deg,#047da9,#0c984e)}
+.note-row{border-color:rgba(0,213,255,.55)}
+@media(max-width:1120px){
+ main{margin-left:205px;padding:16px}
+ .pxs-hero{grid-template-columns:minmax(190px,.8fr) minmax(180px,1fr)}
+ .pxs-hero-side{display:none}
+ .pxs-progress{grid-column:1/span 7}
+ .pxs-time{grid-column:8/-1}
+}
+@media(max-width:760px){
+ body{font-size:14px}
+ .pxs-space-loop{object-position:center center;opacity:.76}
+ body::after{background:linear-gradient(180deg,rgba(0,5,19,.36),rgba(0,7,19,.62) 56%,rgba(0,3,13,.88))}
+ .top.pxs-top{position:sticky;top:0;height:76px;padding:7px 12px;gap:8px;border-radius:0 0 16px 16px}
+ .pxs-menu-btn{display:grid;place-items:center;width:42px;height:42px;flex:none;border:1px solid rgba(0,210,255,.45);border-radius:50%;background:rgba(0,17,34,.72);color:white;font-size:23px}
+ .brandsm{gap:7px}.brandsm img{width:46px;height:46px}
+ .brandsm span b{font-size:14px;letter-spacing:.7px}.brandsm span small{font-size:11px;margin-top:4px;letter-spacing:1px}
+ .pxs-slogan{display:none}
+ .tools{gap:7px;margin-left:auto}
+ .pxs-connected{display:none}
+ .pxs-notification{width:39px;height:39px;font-size:20px}
+ .avatar{width:40px;height:40px}
+ .nav{position:fixed;left:10px;right:10px;top:auto;bottom:8px;width:auto;height:68px;padding:7px 5px;display:flex;flex-direction:row;justify-content:space-around;align-items:stretch;gap:0;overflow:hidden;border-radius:20px;border:1px solid rgba(0,216,255,.66);background:rgba(0,9,24,.96);box-shadow:0 0 26px rgba(0,167,255,.21),0 13px 42px rgba(0,0,0,.65)}
+ .nav button{flex:1;min-width:0;min-height:0;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:2px;padding:4px 1px;border:1px solid transparent;border-radius:13px;font-size:10px;text-align:center}
+ .nav button i{width:auto;font-size:20px;line-height:1.1}
+ .nav button span{font-size:9px;line-height:1.2;white-space:nowrap}
+ .nav button[data-t="wallet"],.nav button[data-t="support"],.nav button[data-t="community"]{display:none}
+ .nav button.on{background:linear-gradient(180deg,rgba(0,255,77,.18),rgba(0,188,255,.12));box-shadow:inset 0 0 0 1px rgba(44,255,82,.36),0 0 13px rgba(0,255,70,.12)}
+ body.pxs-menu-open .nav{left:12px;right:auto;top:84px;bottom:88px;width:min(250px,80vw);height:auto;flex-direction:column;align-items:stretch;justify-content:flex-start;padding:12px;gap:7px;box-shadow:0 15px 45px rgba(0,0,0,.75)}
+ body.pxs-menu-open .nav button{flex:none;min-height:46px;flex-direction:row;justify-content:flex-start;gap:13px;padding:10px 14px;font-size:14px}
+ body.pxs-menu-open .nav button i{width:24px;font-size:21px}
+ body.pxs-menu-open .nav button span{font-size:13px}
+ body.pxs-menu-open .nav button[data-t="wallet"],body.pxs-menu-open .nav button[data-t="support"],body.pxs-menu-open .nav button[data-t="community"]{display:flex}
+ main{margin:0;padding:10px 10px 94px;gap:10px;max-width:none}
+ .pxs-dashboard{grid-template-columns:repeat(12,minmax(0,1fr));gap:10px}
+ .pxs-hero{grid-column:1/-1;min-height:365px;display:block;padding:17px 15px;border-radius:19px;background-image:linear-gradient(90deg,rgba(0,4,18,.7),rgba(0,7,22,.08) 70%),url("assets/dashboard-core.webp");background-size:cover;background-position:center center}
+ .pxs-hero-copy{max-width:190px}
+ .pxs-hero-copy .pxs-eyebrow{font-size:9px;letter-spacing:1.1px}
+ .pxs-hero-copy h1{font-size:26px;line-height:1.06;margin:9px 0}
+ .pxs-hero-copy p{max-width:155px;font-size:11px;line-height:1.35;margin-bottom:12px}
+ .pxs-hero-copy .btn{min-width:0;min-height:42px;padding:9px 12px;font-size:12px}
+ .pxs-hero-coin{display:none}
+ .pxs-balance{grid-column:1/-1;min-height:105px;padding:13px 14px;gap:8px;border-radius:17px}
+ .pxs-balance-left{gap:10px}
+ .pxs-big-icon{width:43px;height:43px;border-radius:12px;font-size:24px}
+ .pxs-balance-value{font-size:clamp(22px,6.3vw,30px);letter-spacing:-.5px}
+ .pxs-balance-value small{font-size:11px}
+ .pxs-balance-note{font-size:10px;margin-top:3px}
+ .pxs-balance .btn{min-width:110px;max-width:125px;min-height:46px;padding:8px 9px;font-size:11px;line-height:1.15}
+ .pxs-engine{grid-column:1/-1;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:8px;padding:14px 13px;border-radius:17px}
+ .pxs-engine-head{gap:6px}.pxs-engine-head h2{font-size:14px}.pxs-engine-head .bolt{font-size:22px}
+ .pxs-live-pill{padding:3px 7px;font-size:9px;letter-spacing:.4px}
+ .pxs-engine-rate{font-size:clamp(26px,7vw,35px);margin-top:9px}
+ .pxs-engine-sub{font-size:10px;margin-top:5px}
+ .pxs-chart{height:88px;gap:3px;padding-top:8px}
+ .pxs-engine-chart-label{font-size:9px;margin-top:5px}
+ .pxs-progress{grid-column:1/span 8;grid-template-columns:105px minmax(0,1fr);gap:9px;padding:12px 9px;border-radius:17px}
+ .pxs-ring-wrap{width:100px;height:100px}
+ .pxs-ring-center b{font-size:22px}.pxs-ring-center span{font-size:9px}
+ .pxs-info-row{gap:4px;padding-bottom:6px}
+ .pxs-info-row span{font-size:9px}.pxs-info-row strong{font-size:11px}.pxs-info-row em{font-size:9px}
+ .pxs-time{grid-column:9/-1;padding:12px 8px;gap:9px;border-radius:17px}
+ .pxs-time-title{font-size:10px;gap:4px}.pxs-time-title i{font-size:16px}
+ .pxs-time-value{font-size:clamp(15px,4.7vw,20px)}
+ .pxs-time .btn{font-size:10px;min-height:34px;padding:6px 4px}
+ .pxs-monitor{grid-column:1/-1;grid-template-columns:minmax(0,1.25fr) minmax(75px,.75fr);gap:8px;padding:12px 12px;border-radius:16px}
+ .pxs-monitor-title{margin-bottom:6px}.pxs-monitor-title strong{font-size:11px}
+ .pxs-terminal-lines{font-size:8px;gap:4px;overflow:hidden}
+ .pxs-monitor-bars{height:42px;gap:2px}
+ .pxs-bottom{grid-column:1/-1;grid-template-columns:1fr 1fr;gap:8px}
+ .pxs-bottom-card{padding:12px 10px;border-radius:16px}
+ .pxs-card-heading{gap:6px;margin-bottom:7px}.pxs-card-heading i{font-size:18px}.pxs-card-heading h3{font-size:11px}
+ .pxs-health-row,.pxs-activity-row{padding:6px 0;font-size:9px;gap:4px}
+ .pxs-daily-card{gap:8px}.pxs-gift{font-size:27px}.pxs-daily-card h3{font-size:14px}.pxs-daily-card p{font-size:10px}
+ .pxs-daily-card .btn{min-width:0;width:100%;min-height:38px;font-size:10px;padding:7px 8px;margin-top:8px}
+ .pxs-disclaimer{font-size:9px;padding:0 5px}
+ .pxs-page-heading h1{font-size:22px}
+ .pxs-page-card{padding:15px}
+ .pxs-profile-grid{grid-template-columns:1fr}
+ .pxs-profile-details{grid-template-columns:1fr 1fr}
+ .ring{width:170px;height:170px}
+ .auth{padding:10px;gap:12px}
+ .auth-art-image{max-height:230px}
+ .phone{padding:21px 17px}
+ .toast{bottom:88px}
+}
+@media(max-width:365px){
+ .brandsm img{width:40px;height:40px}.brandsm span b{font-size:13px}
+ .pxs-progress{grid-template-columns:90px minmax(0,1fr);padding:10px 7px}
+ .pxs-ring-wrap{width:86px;height:86px}
+ .pxs-info-row span{font-size:8px}.pxs-info-row strong{font-size:10px}
+ .pxs-time-value{font-size:14px}
+ .pxs-bottom{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){.pxs-space-loop{display:none}.pxs-chart i{animation:none}}
 
 </style>
 </head>
 <body>
 <noscript><p class="center muted" style="padding:24px">PXS Coin needs JavaScript to run.</p></noscript>
 
+<video class="pxs-space-loop" autoplay muted loop playsinline preload="metadata" poster="assets/dashboard-core.webp" aria-hidden="true"><source src="assets/pxs-space-loop.mp4" type="video/mp4"></video>
 <section id="auth" class="auth">
   <div class="auth-art">
     <img class="auth-art-image" src="assets/auth-hero.webp" alt="PXS COIN PAX SILICA futuristic coin and ecosystem artwork">
@@ -315,22 +492,26 @@ main{max-width:1500px;gap:15px;padding:18px 20px 40px}
 </section>
 
 <div id="app" class="hidden">
-  <header class="top">
-    <div class="brandsm"><img src="assets/pxs-logo.webp" alt=""><span>PXS COIN</span></div>
-    <nav class="nav" aria-label="Main navigation">
-      <button data-t="dash" onclick="show('dash')"><i>🏠</i>Dashboard</button>
-      <button data-t="mine" onclick="show('mine')"><i>⛏️</i>Mining</button>
-      <button data-t="wallet" onclick="show('wallet')"><i>👛</i>Wallet<span class="soon">Soon</span></button>
-      <button data-t="profile" onclick="show('profile')"><i>👤</i>Profile</button>
-      <button data-t="about" onclick="show('about')"><i>🌐</i>About</button>
-      <button data-t="roadmap" onclick="show('roadmap')"><i>🧭</i>Roadmap</button>
-      <button data-t="tokenomics" onclick="show('tokenomics')"><i>🪙</i>Tokenomics</button>
-    </nav>
-    <div class="tools">
-      <button class="icon-btn" aria-label="Notifications" onclick="toast('Notifications are not available yet')">🔔</button>
-      <button class="avatar" id="avatar" aria-label="Account" onclick="show('profile')">?</button>
-    </div>
-  </header>
+  <header class="top pxs-top">
+  <button class="pxs-menu-btn" type="button" aria-label="Open navigation" onclick="document.body.classList.toggle('pxs-menu-open')">☰</button>
+  <div class="brandsm"><img src="assets/pxs-logo.webp" alt="PXS Coin"><span><b>PXS COIN</b><small>PAX SILICA</small></span></div>
+  <div class="pxs-slogan">MINE <i>•</i> EARN <i>•</i> GROW TOGETHER</div>
+  <div class="tools">
+    <span class="pxs-connected"><i></i>Connected <b>▮▮▮</b></span>
+    <button class="icon-btn pxs-notification" aria-label="Notifications" onclick="toast('You are all caught up')">♧<em>3</em></button>
+    <button class="avatar" id="avatar" aria-label="Account" onclick="show('profile')">?</button>
+  </div>
+  <nav class="nav" aria-label="Main navigation">
+    <button data-t="dash" onclick="show('dash')"><i>⌂</i><span>Home</span></button>
+    <button data-t="mine" onclick="show('mine')"><i>⚒</i><span>Mining</span></button>
+    <button data-t="rewards" onclick="show('rewards')"><i>♔</i><span>Rewards</span></button>
+    <button data-t="wallet" onclick="show('wallet')"><i>▣</i><span>Wallet</span></button>
+    <button data-t="profile" onclick="show('profile')"><i>♙</i><span>Profile</span></button>
+    <button data-t="settings" onclick="show('settings')"><i>⚙</i><span>Settings</span></button>
+    <button data-t="support" onclick="show('support')"><i>◉</i><span>Support</span></button>
+    <button data-t="community" onclick="show('community')"><i>♧</i><span>PXS Community</span></button>
+  </nav>
+</header>
   <main id="page"></main>
 </div>
 
@@ -513,6 +694,7 @@ async function resendVerify() {
 }
 
 function show(tab) {
+  document.body.classList.remove('pxs-menu-open');
   S.tab = tab;
   document.querySelectorAll('.nav button').forEach(b => {
     const on = b.dataset.t === tab;
@@ -950,60 +1132,99 @@ async function claimDaily() {
   }
 })();
 
-/* Reference-matched dashboard layout; all figures below come from the signed-in account/config. */
-VIEWS.dash = () => {
-  const u=S.user, on=!!u.miningSince, daily=dailyState(), earned=total();
-  S.lastReady=daily.ready;
-  const bars=Array.from({length:24},(_,i)=>'<i style="--h:'+ (14+Math.abs(Math.sin(i*1.41))*55)+'px"></i>').join('');
-  return `
-  <section class="hub pxs-home">
-    <aside class="glass eco">
-      <h2>PXS ECOSYSTEM</h2><p class="muted">Mine · Earn · Grow Together</p>
-      <nav class="eco-menu">
-        <button onclick="show('dash')"><i>⌂</i>Home</button>
-        <button onclick="show('mine')"><i>⛏</i>Mining</button>
-        <button onclick="show('wallet')"><i>▣</i>Wallet</button>
-        <button onclick="show('profile')"><i>♙</i>Profile</button>
-      </nav>
-    </aside>
-    <section class="glass hero-center">
-      <div class="hero-overlay">
-        <div class="muted">WELCOME BACK, <b style="color:#fff">@${esc(u.username)}</b></div>
-        <div class="big"><span id="live">${earned.toFixed(2)}</span> <small style="font-size:15px">PXS</small></div>
-        <p class="muted small-note">PRE-LAUNCH REWARD POINTS · ${on?'MINING ACTIVE':'READY TO MINE'}</p>
-      </div>
-    </section>
-    <aside class="glass free">
-      <div class="pick">⚡</div><h2>MINING ENGINE</h2>
-      <span class="soon-badge">${on?'● ACTIVE':'● STANDBY'}</span>
-      <div class="bars" aria-hidden="true">${bars}</div>
-      <b style="font-size:22px;color:var(--green)">${Number(S.config.rate).toFixed(2)} PXS / HR</b>
-      <button class="btn ${on?'ghost':'pulse'}" onclick="toggleMine()">${on?'Stop & Collect':'▶ Start Mining'}</button>
-      <p class="muted small-note">Session limit: ${S.config.maxHours} hours</p>
-    </aside>
-  </section>
-  <section class="glass" style="display:grid;grid-template-columns:minmax(0,1fr) auto;gap:14px;align-items:center;padding:18px 20px">
-    <div style="display:flex;align-items:center;gap:14px;min-width:0">
-      <span style="font-size:34px;color:var(--green)">▣</span><div><span class="stat-label">YOUR BALANCE</span><div class="big" style="font-size:clamp(25px,4vw,38px)"><span id="balance">${Number(u.balance).toFixed(2)}</span> <small style="font-size:14px">PXS</small></div><span class="stat-sub">Available pre-launch reward points</span></div>
-    </div>
-    <button class="btn" onclick="show('mine')">Claim Rewards →</button>
-  </section>
-  <section class="stats" aria-label="PXS account statistics">
-    <div class="stat"><span class="stat-label">Mining progress</span><b class="stat-value">${Math.min(100,Math.round(hours(u)/S.config.maxHours*100))}%</b><span class="stat-sub">Current session</span></div>
-    <div class="stat"><span class="stat-label">Mining rate</span><b class="stat-value">${Number(S.config.rate).toFixed(2)} PXS/h</b><span class="stat-sub">${on?'Session running':'Not currently mining'}</span></div>
-    <div class="stat"><span class="stat-label">Daily reward</span><b class="stat-value">${daily.ready?'Ready':'In '+daily.hoursLeft+'h'}</b><span class="stat-sub">+${S.config.dailyBonus} PXS every 24h</span></div>
-    <div class="stat"><span class="stat-label">Community referrals</span><b class="stat-value">${u.referrals}</b><span class="stat-sub">Friends who joined</span></div>
-  </section>
-  <section class="features">
-    <div><i>◈</i>Account security</div><div><i>⌁</i>Reward tracking</div><div><i>🌐</i>Global community</div><div><i>⚡</i>Mining session</div>
-  </section>
-  <section class="glass" style="display:flex;justify-content:space-between;gap:14px;align-items:center;flex-wrap:wrap">
-    <div><span class="stat-label">DAILY REWARD</span><h2>Claim your daily PXS</h2><p class="muted small-note">Your next eligible reward is based on your account claim history.</p></div>
-    <button class="btn ${daily.ready?'pulse':'ghost'}" onclick="claimDaily()" ${daily.ready?'':'disabled'}>${daily.ready?'🎁 Claim '+S.config.dailyBonus+' PXS':'Available in '+daily.hoursLeft+'h'}</button>
-  </section>
-  <p class="muted small-note center">PXS balances are pre-launch platform reward points, not cryptocurrency or cash value. Mining rate is the configured app reward rate, not proof of blockchain mining.</p>
-  `;
+
+/* ===== PXS proposal-matched dashboard views (data remains account-backed) ===== */
+const pxsNum = n => Number(n || 0).toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const pxsPct = () => Math.max(0,Math.min(100,Math.round(hours(S.user)/Math.max(1,S.config.maxHours)*100)));
+const pxsRemaining = () => Math.max(0,(S.config.maxHours-hours(S.user))*3600000);
+const pxsClock = ms => {
+  const s=Math.max(0,Math.floor(ms/1000)), h=Math.floor(s/3600), m=Math.floor((s%3600)/60), sec=s%60;
+  return [h,m,sec].map(v=>String(v).padStart(2,'0')).join(':');
 };
+const pxsBars = (count, cls) => Array.from({length:count},(_,i)=>{
+  const h=18+Math.round(Math.abs(Math.sin(i*1.73)+Math.cos(i*.63))*.5*78);
+  return '<i style="--bar:'+h+'%;--delay:'+(i*.045)+'s"></i>';
+}).join('');
+const pxsStatus = () => S.user.miningSince ? 'MINING ACTIVE' : 'READY TO MINE';
+const pxsDisclaimer = '<p class="pxs-disclaimer">PXS balances are pre-launch platform reward points. This interface does not represent live blockchain mining, a live hashrate, market price, or cash value.</p>';
+
+VIEWS.dash = function(){
+ const u=S.user, active=!!u.miningSince, ready=dailyState().ready, pct=pxsPct(), rate=Number(S.config.rate||0);
+ const balance=Number(u.balance||0);
+ const daily=Number(S.config.dailyBonus||0);
+ const rewardLabel=ready?'Available now':'Next claim in '+dailyState().hoursLeft+'h';
+ const rateText=rate.toFixed(2)+' PXS / HR';
+ const hero='<section class="pxs-hero">'+
+   '<div class="pxs-hero-copy"><span class="pxs-eyebrow">PXS COIN · PAX SILICA</span>'+
+   '<h1>The Future of Digital Finance <em>is Here!</em></h1>'+
+   '<p>PXS Coin — a next-generation rewards community for a better tomorrow.</p>'+
+   '<button class="btn" onclick="show(\'mine\')">⚒ Start Mining <span aria-hidden="true">→</span></button></div>'+
+   '<div class="pxs-hero-coin"><img src="assets/dashboard-core.webp" alt="PXS Coin holographic core"></div>'+
+   '<div class="pxs-hero-side">'+
+     '<div class="pxs-mini-stat"><span class="stat-label">Your Balance</span><strong>'+pxsNum(balance)+' PXS</strong><small>Account reward points</small></div>'+
+     '<div class="pxs-mini-stat"><span class="stat-label">Mining Power</span><strong>'+rateText+'</strong><small>'+(active?'● Session active':'● Session idle')+'</small></div>'+
+     '<div class="pxs-mini-stat"><span class="stat-label">Session Progress</span><strong>'+pct+'%</strong><small>Maximum '+S.config.maxHours+' hours per session</small></div>'+
+   '</div></section>';
+ const balanceCard='<section class="pxs-balance"><div class="pxs-balance-left"><span class="pxs-big-icon">▣</span><div><span class="stat-label">Your Balance</span><div class="pxs-balance-value"><span id="pxs-balance-value">'+pxsNum(balance)+'</span> <small>PXS</small></div><div class="pxs-balance-note">Pre-launch rewards balance</div></div></div><button class="btn" onclick="show(\'rewards\')">♔ Claim Rewards&nbsp; →</button></section>';
+ const engine='<section class="pxs-engine"><div><div class="pxs-engine-head"><span class="bolt">ϟ</span><h2>Mining Engine</h2><span class="pxs-live-pill"><i>●</i>'+(active?'LIVE':'READY')+'</span></div><div class="pxs-engine-rate">'+rateText+'</div><div class="pxs-engine-sub">'+(active?'Mining session is currently running':'Start a session to earn PXS reward points')+'</div></div><div><div class="pxs-chart">'+pxsBars(25,'')+'</div><div class="pxs-engine-chart-label"><span>PXS REWARD ENGINE</span><span>'+(active?'SESSION ACTIVE':'STANDBY')+'</span></div></div></section>';
+ const progress='<section class="pxs-progress"><div class="pxs-ring-wrap"><svg viewBox="0 0 120 120" aria-hidden="true"><defs><linearGradient id="pxsRingGradient" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#13dfff"/><stop offset="100%" stop-color="#35ff4e"/></linearGradient></defs><circle class="track" cx="60" cy="60" r="52"></circle><circle id="pxs-progress-arc" class="value" cx="60" cy="60" r="52" stroke-dashoffset="'+(326.7*(1-pct/100))+'"></circle></svg><div class="pxs-ring-center"><b id="pxs-progress-percent">'+pct+'%</b><span>Mining<br>Progress</span></div></div><div class="pxs-progress-info"><div class="pxs-info-row"><div><span>Mining Reward Rate</span><strong>'+rate.toFixed(2)+' PXS / hour</strong></div><em>Configured</em></div><div class="pxs-info-row"><div><span>Referral Members</span><strong>'+Number(u.referrals||0).toLocaleString()+'</strong></div><em>Account data</em></div><div class="pxs-info-row"><div><span>Daily Reward</span><strong>+'+daily.toFixed(2)+' PXS</strong></div><em>'+(ready?'Ready':'Claim cooldown')+'</em></div></div></section>';
+ const timeCard='<section class="pxs-time"><div class="pxs-time-title"><i>◷</i> Time Remaining</div><div class="pxs-time-value" id="pxs-time-left">'+(active?pxsClock(pxsRemaining()):'--:--:--')+'</div><button class="btn ghost" onclick="show(\'mine\')">'+(active?'View Mining':'Boost Mining')+' ⚡</button></section>';
+ const monitor='<section class="pxs-monitor"><div><div class="pxs-monitor-title"><strong>⌁ PXS Live Monitor</strong><span class="pxs-live-pill"><i>●</i>ACCOUNT</span></div><div class="pxs-terminal-lines"><div><b>›</b> ACCOUNT STATUS ........ '+(u.emailVerified?'VERIFIED':'EMAIL PENDING')+'</div><div><b>›</b> MINING SESSION ......... '+(active?'ACTIVE':'IDLE')+'</div><div><b>›</b> REWARD ENGINE .......... '+rate.toFixed(2)+' PXS / HOUR</div></div></div><div class="pxs-monitor-bars">'+pxsBars(18,'')+'</div></section>';
+ const bottom='<section class="pxs-bottom"><div class="pxs-bottom-card"><div class="pxs-card-heading"><i>▣</i><h3>Account Health</h3></div><div class="pxs-health-row"><span>Email Verification</span><strong class="'+(u.emailVerified?'pxs-status-ok':'')+'">'+(u.emailVerified?'✓ Verified':'Pending')+'</strong></div><div class="pxs-health-row"><span>Mining Engine</span><strong class="pxs-status-ok">'+(active?'● Active':'Ready')+'</strong></div><div class="pxs-health-row"><span>Reward Wallet</span><strong>'+pxsNum(balance)+' PXS</strong></div></div>'+
+ '<div class="pxs-bottom-card"><div class="pxs-card-heading"><i>♔</i><h3>Daily Rewards</h3></div><div class="pxs-daily-card"><div><span class="pxs-gift">🎁</span><h3>+'+daily.toFixed(2)+' PXS</h3><p>'+rewardLabel+'</p></div><div style="min-width:105px"><button class="btn" onclick="claimDaily()" '+(ready?'':'disabled')+'>'+(ready?'Claim Reward →':'Come Back Later')+'</button></div></div></div></section>';
+ return '<div class="pxs-dashboard">'+hero+balanceCard+engine+progress+timeCard+monitor+bottom+pxsDisclaimer+'</div>';
+};
+
+VIEWS.mine = function(){
+ const u=S.user, active=!!u.miningSince, pct=pxsPct(), rate=Number(S.config.rate||0);
+ return '<div class="pxs-dashboard"><div class="pxs-page-heading"><h1>Mining Center</h1><p>Manage your PXS reward session.</p></div>'+
+ '<section class="pxs-page-card glass" style="grid-column:1/-1;display:grid;grid-template-columns:minmax(180px,.7fr) minmax(0,1fr);gap:24px;align-items:center">'+
+ '<div class="center"><div class="pxs-ring-wrap" style="margin:0 auto 14px"><svg viewBox="0 0 120 120"><defs><linearGradient id="pxsRingGradient2"><stop stop-color="#13dfff"/><stop offset="1" stop-color="#35ff4e"/></linearGradient></defs><circle class="track" cx="60" cy="60" r="52" stroke="rgba(0,190,255,.18)" fill="none" stroke-width="8"/><circle cx="60" cy="60" r="52" fill="none" stroke="url(#pxsRingGradient2)" stroke-width="8" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="'+(326.7*(1-pct/100))+'" transform="rotate(-90 60 60)"/></svg><div class="pxs-ring-center"><b>'+pct+'%</b><span>Progress</span></div></div><span class="pxs-live-pill">'+(active?'● MINING ACTIVE':'● READY')+'</span></div>'+
+ '<div><span class="pxs-eyebrow">PXS REWARD ENGINE</span><h2 style="font-size:26px;margin:9px 0">'+(active?'Your session is running':'Start your mining session')+'</h2><p>Earn '+rate.toFixed(2)+' PXS reward points per hour, up to '+S.config.maxHours+' hours per session. This is the app reward rate, not a blockchain hashrate.</p><div class="pxs-engine-rate" style="font-size:36px">'+rate.toFixed(2)+' PXS / HR</div><p class="muted">'+(active?'Time remaining: '+pxsClock(pxsRemaining()):'No active session')+'</p><button class="btn" onclick="toggleMine()">'+(active?'Stop & Collect':'⚒ Start Mining')+'</button></div></section>'+
+ '<section class="pxs-page-card glass"><h2>Mining Rules</h2><p>Reward points are calculated by the application when you collect a completed or active session. The session limit is '+S.config.maxHours+' hours.</p></section>'+pxsDisclaimer+'</div>';
+};
+
+VIEWS.rewards = function(){
+ const d=dailyState(), daily=Number(S.config.dailyBonus||0);
+ return '<div class="pxs-dashboard"><div class="pxs-page-heading"><h1>Rewards Center</h1><p>Daily claim and community referral rewards.</p></div>'+
+ '<section class="pxs-page-card glass"><div class="pxs-daily-card"><div><span class="pxs-gift" style="font-size:48px">🎁</span><h2>Daily Reward</h2><p>Claim your configured daily reward of '+daily.toFixed(2)+' PXS points.</p><p class="muted">'+(d.ready?'Your daily reward is available now.':'Your next claim is available in about '+d.hoursLeft+' hour(s).')+'</p></div><button class="btn" style="max-width:220px" onclick="claimDaily()" '+(d.ready?'':'disabled')+'>'+(d.ready?'Claim +'+daily.toFixed(2)+' PXS':'Not Ready Yet')+'</button></div></section>'+
+ '<section class="pxs-page-card glass"><h2>Referral Rewards</h2><p>Share your invite link with friends. Referral rewards are subject to email verification and the configured mining qualification rules.</p><div class="copyrow"><input readonly value="'+esc(refLink())+'" onclick="this.select()" aria-label="Your referral link"><button class="btn ghost" onclick="copyLink()">Copy Invite Link</button></div><div class="pxs-detail"><span>Friends Joined</span><strong>'+Number(S.user.referrals||0).toLocaleString()+'</strong></div></section>'+pxsDisclaimer+'</div>';
+};
+
+VIEWS.wallet = function(){
+ return '<div class="pxs-dashboard"><div class="pxs-page-heading"><h1>PXS Wallet</h1><p>Your account reward balance and future wallet roadmap.</p></div><section class="pxs-page-card glass center"><span class="soon-badge">Wallet Features Coming Soon</span><h2 style="margin-top:14px">Your PXS Rewards Balance</h2><div class="pxs-engine-rate">'+pxsNum(S.user.balance)+' PXS</div><p>These are pre-launch reward points only. No token transfer, withdrawal, cash value, or blockchain wallet connection is available in this version.</p></section></div>';
+};
+
+VIEWS.profile = function(){
+ const u=S.user;
+ return '<div class="pxs-dashboard"><div class="pxs-page-heading"><h1>My Profile</h1><p>Manage your PXS account information.</p></div><section class="pxs-page-card glass"><div class="pxs-profile-grid"><div class="pxs-profile-identity"><div class="pxs-profile-avatar">'+esc((u.username||'P').charAt(0).toUpperCase())+'</div><h2>'+esc(u.username)+'</h2><span class="pxs-live-pill">'+(u.emailVerified?'✓ VERIFIED MEMBER':'EMAIL NOT VERIFIED')+'</span><p class="muted">PXS Community Member</p><button class="btn ghost" onclick="logout()">Log Out</button></div><div class="pxs-profile-details"><div class="pxs-detail"><span>Username</span><strong>'+esc(u.username)+'</strong></div><div class="pxs-detail"><span>Email Address</span><strong>'+esc(u.email)+'</strong></div><div class="pxs-detail"><span>Available Points</span><strong>'+pxsNum(u.balance)+' PXS</strong></div><div class="pxs-detail"><span>Referral Members</span><strong>'+Number(u.referrals||0)+'</strong></div><div class="pxs-detail"><span>Email Verification</span><strong>'+(u.emailVerified?'Verified':'Pending')+'</strong></div><div class="pxs-detail"><span>Mining Status</span><strong>'+(u.miningSince?'Active':'Idle')+'</strong></div></div></div></section><section class="pxs-page-card glass"><h2>Your Referral Link</h2><p>Invite your friends to join the PXS community.</p><div class="copyrow"><input readonly value="'+esc(refLink())+'" onclick="this.select()" aria-label="Your referral link"><button class="btn ghost" onclick="copyLink()">Copy Link</button></div></section>'+pxsDisclaimer+'</div>';
+};
+
+VIEWS.settings = function(){
+ return '<div class="pxs-dashboard"><div class="pxs-page-heading"><h1>Settings</h1><p>Account preferences and security.</p></div><section class="pxs-page-card glass"><h2>Account Security</h2><div class="pxs-health-row"><span>Email Verification</span><strong class="'+(S.user.emailVerified?'pxs-status-ok':'')+'">'+(S.user.emailVerified?'✓ Verified':'Pending')+'</strong></div><div class="pxs-health-row"><span>Login Session</span><strong class="pxs-status-ok">● Active</strong></div><div class="pxs-health-row"><span>Mining Session</span><strong>'+(S.user.miningSince?'Active':'Idle')+'</strong></div><p>Security and notification preferences will be expanded here. Your authentication and account records remain managed by the existing application.</p><button class="btn ghost" onclick="logout()">Log Out</button></section></div>';
+};
+
+VIEWS.support = function(){
+ return '<div class="pxs-dashboard"><div class="pxs-page-heading"><h1>PXS Support</h1><p>Help and project information.</p></div><section class="pxs-page-card glass"><h2>How can we help?</h2><p>For account problems, check your email verification status and confirm that you are using the correct login details.</p><p>Mining sessions and reward balances shown here are application reward points. This preview does not represent blockchain mining or a tradable token.</p></section></div>';
+};
+
+VIEWS.community = function(){
+ return '<div class="pxs-dashboard"><div class="pxs-page-heading"><h1>PXS Community</h1><p>Mine · Earn · Grow Together.</p></div><section class="pxs-page-card glass"><h2>Invite the Community</h2><p>Share your referral link and help grow the PXS community.</p><div class="copyrow"><input readonly value="'+esc(refLink())+'" onclick="this.select()" aria-label="Your referral link"><button class="btn ghost" onclick="copyLink()">Copy Link</button></div><div class="pxs-detail"><span>Community Referrals</span><strong>'+Number(S.user.referrals||0)+'</strong></div></section></div>';
+};
+
+window.pxsUpdateDashboard = function(){
+ if(!S.user) return;
+ const balance=document.getElementById('pxs-balance-value');
+ if(balance) balance.textContent=pxsNum(total());
+ const pct=pxsPct();
+ const percent=document.getElementById('pxs-progress-percent');
+ if(percent) percent.textContent=pct+'%';
+ const arc=document.getElementById('pxs-progress-arc');
+ if(arc) arc.style.strokeDashoffset=326.7*(1-pct/100);
+ const clock=document.getElementById('pxs-time-left');
+ if(clock) clock.textContent=S.user.miningSince?pxsClock(pxsRemaining()):'--:--:--';
+};
+setInterval(window.pxsUpdateDashboard,1000);
 
 </script>
 </body>
